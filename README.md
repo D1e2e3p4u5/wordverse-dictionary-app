@@ -1,0 +1,1 @@
+# wordverse-dictionary-app
